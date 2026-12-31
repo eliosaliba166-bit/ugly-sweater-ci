@@ -1,0 +1,16 @@
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"The runner is tap dancing on the red light.","tier":"spicy","name":"test-auth","detail":"test-auth"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"This check is tap dancing on the red light.","tier":"spicy","name":"test-layout","detail":"test-layout"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"That branch has tangled the whole yarn basket.","tier":"spicy","name":"test-cache","detail":"test-cache"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"The runner is tap dancing on the red light.","tier":"spicy","name":"test-auth","detail":"test-auth"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"This check is tap dancing on the red light.","tier":"spicy","name":"test-layout","detail":"test-layout"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"That branch has tangled the whole yarn basket.","tier":"spicy","name":"test-cache","detail":"test-cache"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"The runner is tap dancing on the red light.","tier":"spicy","name":"test-auth","detail":"test-auth"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"This check is tap dancing on the red light.","tier":"spicy","name":"test-layout","detail":"test-layout"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"That branch has tangled the whole yarn basket.","tier":"spicy","name":"test-cache","detail":"test-cache"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"The build summoned a committee of confused mittens.","tier":"absurd","name":"flaky-retry","detail":"flaky-retry"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"That assertion needs a gentler nudge.","tier":"mild","name":"docs-check","detail":"docs-check"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"The runner could use one tidy thread.","tier":"mild","name":"lint-skip","detail":"lint-skip"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"That assertion needs a gentler nudge.","tier":"mild","name":"docs-check","detail":"docs-check"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"The runner could use one tidy thread.","tier":"mild","name":"lint-skip","detail":"lint-skip"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"That assertion needs a gentler nudge.","tier":"mild","name":"docs-check","detail":"docs-check"}
+{"level":"info","event":"knit_roast","at":"2026-12-31T06:39:49.053Z","message":"The runner could use one tidy thread.","tier":"mild","name":"lint-skip","detail":"lint-skip"}

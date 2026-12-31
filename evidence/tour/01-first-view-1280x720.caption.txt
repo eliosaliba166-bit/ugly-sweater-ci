@@ -1,0 +1,1 @@
+Desktop first view at 1280x720: local recorded real-repo response, not live; outcomes are not measured.

@@ -1,0 +1,17 @@
+{
+  "protocol_version": "owner-trial-v1.1",
+  "frozen_on": "2026-12-31",
+  "status": "empty template; no observations recorded",
+  "definitions": {
+    "started": "Count an attempt at the first instruction step, including stopped and in-progress attempts.",
+    "completed": "Count only after the participant completes the frozen task.",
+    "diagnosis_minutes": "Whole minutes from first_seen_at to check_opened_at for the same public failed run.",
+    "independent_review": "A reviewer other than entered_by opens the canonical run URL and checks date, conclusion, and named check categories.",
+    "outcome_claim": "Do not claim benefit or compare diagnosis times until matched before/after cohorts use the same frozen definitions."
+  },
+  "setup": [],
+  "task_results": [],
+  "diagnosis": [],
+  "coverage": [],
+  "reviews": []
+}

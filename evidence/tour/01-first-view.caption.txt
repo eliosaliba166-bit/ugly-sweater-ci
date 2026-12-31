@@ -1,0 +1,1 @@
+First view: recorded response label, current health, and complete sweater (local mock); recorded data, not live; owner outcomes not measured.

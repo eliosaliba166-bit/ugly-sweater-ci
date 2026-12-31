@@ -1,0 +1,1 @@
+Report: read-only failure, flaky, skipped, and recent-run summary from the local mock; recorded fixture, not live.

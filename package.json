@@ -1,0 +1,19 @@
+{
+  "name": "ugly-sweater-ci",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs && node tools/check-video-pack.mjs && node tools/doc-check.mjs",
+    "mock": "node mock-gateway.mjs",
+    "voice-lint": "node scripts/voice-lint.mjs",
+    "judge-qa": "node scripts/check-judge-qa.mjs",
+    "a11y": "node tools/a11y-check.mjs",
+    "doc-check": "node tools/wave49-check.mjs",
+    "load-local": "node tools/load-local.mjs"
+  }
+}

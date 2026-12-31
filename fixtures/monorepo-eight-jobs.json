@@ -1,0 +1,14 @@
+{
+  "label": "demo fixture; synthetic monorepo with 8 jobs",
+  "repo": "demo/monorepo",
+  "commit": "wave8m-monorepo-fixture",
+  "runs": [
+    {"name":"unit-linux","conclusion":"success"}, {"name":"unit-windows","conclusion":"success"},
+    {"name":"lint","conclusion":"success"}, {"name":"typecheck","conclusion":"success"},
+    {"name":"integration","conclusion":"failure"}, {"name":"docs","conclusion":"skipped"},
+    {"name":"package","conclusion":"success"}, {"name":"security","conclusion":"success"}
+  ],
+  "failures": [{"name":"integration / database timeout"}],
+  "flaky": [],
+  "skipped": [{"name":"docs / link check"}]
+}

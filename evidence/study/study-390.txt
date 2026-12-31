@@ -1,0 +1,19 @@
+{
+  "scroll": 390,
+  "inner": 390,
+  "rows": 10,
+  "copy": "Ugly Sweater CI\n\nBack to sweater · More\n\nCI seasons\n\nA snapshot of 8 runs, not a rating of a project.\n\nRecorded 2026-12-30 — Not live — 10 repositories\n\nCI score\nSize\nFlaky candidates\nCompleted runs sampled\n vercel/next.js\n100/100\nXS\n0\n8\n facebook/react\n100/100\nXS\n0\n8\n nodejs/node\n100/100\nXS\n0\n8\n pytorch/pytorch\n100/100\nXS\n0\n8\n microsoft/vscode\n100/100\nXS\n0\n8\n rust-lang/rust\n92/100\nXS\n0\n8\n django/django\n92/100\nXS\n0\n8\n home-assistant/core\n100/100\nXS\n0\n8\n kubernetes/kubernetes\n100/100\nXS\n0\n8\n golang/go\n100/100\nXS\n0\n8\n\nCI score summarizes observed failures and flaky candidates only; skipped jobs are not penalized. It does not measure project quality or developer outcomes. No maintainer validation or developer outcomes have been recorded.\n\nMethod and limits: recorded, dated data, not live; at most 8 completed runs per repository; small sample; flaky candidates are not proof. Public view score: failures and flaky candidates only. Skipped jobs are shown as data and sweater holes, not deducted from the score. This is not a project-quality or developer-outcome measure. No maintainer validation has been recorded.",
+  "repos": [
+    " vercel/next.js",
+    " facebook/react",
+    " nodejs/node",
+    " pytorch/pytorch",
+    " microsoft/vscode",
+    " rust-lang/rust",
+    " django/django",
+    " home-assistant/core",
+    " kubernetes/kubernetes",
+    " golang/go"
+  ],
+  "keyboardSortVerified": true
+}

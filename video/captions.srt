@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:05,000
+LOCAL BUILD · saved screenshot, not live · The public Sprite page is shown only when today’s capture succeeds.
+
+2
+00:00:05,000 --> 00:00:10,000
+LOCAL BUILD · recorded fixture · Failures become patches. Skips become holes. Flaky checks blink.
+
+3
+00:00:10,000 --> 00:00:15,000
+LOCAL BUILD · recorded fixture · Run evidence stays visible beside each sweater.
+
+4
+00:00:15,000 --> 00:00:20,000
+LOCAL BUILD · deterministic rules · Same check failed, then passed on a later run: classify as flaky candidate.
+
+5
+00:00:20,000 --> 00:00:25,000
+LOCAL BUILD · generated preview · Badge · embed · Markdown report. Read only, with no GitHub writes.
+
+6
+00:00:25,000 --> 00:00:30,000
+LOCAL BUILD · mock gateway · Knit now is available to refresh from the local fixture gateway.
+
+7
+00:00:30,000 --> 00:00:35,000
+LOCAL BUILD · mock gateway · Judge mode lists gateway paths and health without credentials.
+
+8
+00:00:35,000 --> 00:00:40,000
+LOCAL BUILD · setup guide · Connect GitHub through Sprites, set the repository, then review the sweater.
+
+9
+00:00:40,000 --> 00:00:45,000
+LOCAL BUILD · repository workflow · The project includes its own GitHub Actions workflow. This does not prove external adoption.
+
+10
+00:00:45,000 --> 00:00:50,000
+LOCAL BUILD · recorded study, not live · 2026-12-30 · 10 public repos · 8 runs each (80) · 2 failed jobs · 0 flaky candidates. Read-only GitHub Actions gateway; max 12 calls per repo; 2 repos concurrent. Small sample, no maintainer validation. No flaky candidates in this sample; this says nothing about project quality.
+
+11
+00:00:50,000 --> 00:00:55,000
+LOCAL BUILD · not measured · Users, time saved, uptime, Sprite cost, and production accuracy are not measured.
+
+12
+00:00:55,000 --> 00:01:00,000
+LOCAL BUILD · project identity · Ugly Sweater CI · github.com/eliosaliba166-bit/ugly-sweater-ci

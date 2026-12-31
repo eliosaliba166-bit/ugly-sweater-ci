@@ -1,0 +1,1 @@
+Desktop first view at 1366x720: local recorded response, not live; decision summary explains the displayed checks.

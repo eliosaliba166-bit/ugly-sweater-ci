@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title desc">
+  <title id="title">Ugly Sweater CI architecture</title>
+  <desc id="desc">The Sprite uses a connector gateway to reach GitHub, then an agent loop stores state for the server, browser page, and embed.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#333"/></marker></defs>
+  <g fill="#fff8d9" stroke="#b0182a" stroke-width="3"><rect x="20" y="75" width="140" height="75" rx="12"/><rect x="205" y="75" width="160" height="75" rx="12"/><rect x="410" y="75" width="140" height="75" rx="12"/><rect x="595" y="75" width="140" height="75" rx="12"/><rect x="800" y="28" width="140" height="60" rx="12"/><rect x="800" y="142" width="140" height="60" rx="12"/></g>
+  <g fill="#161616" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle"><text x="90" y="108">Fly Sprite</text><text x="90" y="131">agent host</text><text x="285" y="108">Connector</text><text x="285" y="131">gateway</text><text x="480" y="108">Agent</text><text x="480" y="131">loop + state</text><text x="665" y="108">HTTP</text><text x="665" y="131">server + API</text><text x="870" y="65">Browser page</text><text x="870" y="179">Read-only embed</text></g>
+  <g fill="none" stroke="#333" stroke-width="3" marker-end="url(#arrow)"><path d="M160 112H200"/><path d="M365 112H405"/><path d="M550 112H590"/><path d="M735 92L795 64"/><path d="M735 132L795 164"/></g>
+</svg>

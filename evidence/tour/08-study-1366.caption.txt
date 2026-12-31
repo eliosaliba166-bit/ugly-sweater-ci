@@ -1,0 +1,1 @@
+CI seasons: recorded 2026-12-30, 10 repositories, 8 runs each, not live; public score does not penalize skips.

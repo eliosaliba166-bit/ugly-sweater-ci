@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["ok", "mode", "uptime", "lastFetchTime", "lastLatencyMs", "lastError", "gatewayState"],
+  "properties": {
+    "ok": { "type": "boolean" },
+    "mode": { "type": "string" },
+    "uptime": { "type": "integer", "minimum": 0 },
+    "lastFetchTime": { "type": ["string", "null"] },
+    "lastLatencyMs": { "type": ["number", "null"] },
+    "lastError": { "type": ["string", "null"] },
+    "gatewayState": { "type": "string" }
+  }
+}

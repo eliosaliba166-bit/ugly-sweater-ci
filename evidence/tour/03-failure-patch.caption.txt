@@ -1,0 +1,1 @@
+Failure patch: the recorded sweater names its failing checks from the local mock; fixture examples, not live.

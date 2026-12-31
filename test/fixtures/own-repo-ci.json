@@ -1,0 +1,9 @@
+{
+  "repo": "eliosaliba166-bit/ugly-sweater-ci",
+  "commit": "fixture-own-ci-49m",
+  "green": false,
+  "runs": [{ "name": "test.yml / node --test", "conclusion": "failure" }],
+  "failures": [{ "name": "workflow fixture regression", "sha": "fixture-own-ci-49m", "conclusion": "failure" }],
+  "flaky": [],
+  "skipped": []
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "scene": "01-opening",
+    "source": "LOCAL BUILD · saved screenshot, not live",
+    "text": "LOCAL BUILD · saved screenshot, not live The public Sprite page is shown only when today’s capture succeeds."
+  },
+  {
+    "scene": "02-sweater",
+    "source": "LOCAL BUILD · recorded fixture",
+    "text": "LOCAL BUILD · recorded fixture Failures become patches. Skips become holes. Flaky checks blink."
+  },
+  {
+    "scene": "03-evidence",
+    "source": "LOCAL BUILD · recorded fixture",
+    "text": "LOCAL BUILD · recorded fixture Run evidence stays visible beside each sweater."
+  },
+  {
+    "scene": "04-decision-log",
+    "source": "LOCAL BUILD · deterministic rules",
+    "text": "LOCAL BUILD · deterministic rules Same check failed, then passed on a later run: classify as flaky candidate."
+  },
+  {
+    "scene": "05-share-card",
+    "source": "LOCAL BUILD · generated preview",
+    "text": "LOCAL BUILD · generated preview Badge · embed · Markdown report. Read only, with no GitHub writes."
+  },
+  {
+    "scene": "06-knit-now",
+    "source": "LOCAL BUILD · mock gateway",
+    "text": "LOCAL BUILD · mock gateway Knit now is available to refresh from the local fixture gateway."
+  },
+  {
+    "scene": "07-judge-mode",
+    "source": "LOCAL BUILD · mock gateway",
+    "text": "LOCAL BUILD · mock gateway Judge mode lists gateway paths and health without credentials."
+  },
+  {
+    "scene": "08-adoption",
+    "source": "LOCAL BUILD · setup guide",
+    "text": "LOCAL BUILD · setup guide Connect GitHub through Sprites, set the repository, then review the sweater."
+  },
+  {
+    "scene": "09-dogfood",
+    "source": "LOCAL BUILD · repository workflow",
+    "text": "LOCAL BUILD · repository workflow The project includes its own GitHub Actions workflow. This does not prove external adoption."
+  },
+  {
+    "scene": "10-study",
+    "source": "LOCAL BUILD · recorded study, not live",
+    "text": "LOCAL BUILD · recorded study, not live 2026-12-30 · 10 public repos · 8 runs each (80) · 2 failed jobs · 0 flaky candidates. Read-only GitHub Actions gateway; max 12 calls per repo; 2 repos concurrent. Small sample, no maintainer validation. No flaky candidates in this sample; this says nothing about project quality."
+  },
+  {
+    "scene": "11-limits",
+    "source": "LOCAL BUILD · not measured",
+    "text": "LOCAL BUILD · not measured Users, time saved, uptime, Sprite cost, and production accuracy are not measured."
+  },
+  {
+    "scene": "12-closing",
+    "source": "LOCAL BUILD · project identity",
+    "text": "LOCAL BUILD · project identity Ugly Sweater CI · github.com/eliosaliba166-bit/ugly-sweater-ci"
+  }
+]

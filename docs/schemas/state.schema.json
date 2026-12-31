@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["data", "sweater", "gatewayState", "repo", "mode", "dataSource"],
+  "properties": {
+    "repo": { "type": "string" },
+    "mode": { "type": "string" },
+    "dataSource": { "type": "string" },
+    "gatewayState": { "type": "string" },
+    "sweater": { "type": "string" },
+    "data": { "type": ["object", "null"] }
+  }
+}

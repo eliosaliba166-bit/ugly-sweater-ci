@@ -1,0 +1,12 @@
+{
+  "recorded": true,
+  "live": false,
+  "demoFixture": true,
+  "date": "2026-12-30",
+  "method": "Screenshot fixture only; not a repository measurement.",
+  "limits": ["Demo fixture only", "Not live", "No project conclusions"],
+  "repos": [
+    {"repo":"demo/evergreen","status":"measured","runs":8,"jobsAnalysed":24,"failedJobs":0,"flakyCandidates":0,"skipped":0,"healthScore":100,"size":"XS","apiCallsMade":5,"latencyMs":4,"thumbnail":""},
+    {"repo":"demo/tangled-yarn","status":"measured","runs":8,"jobsAnalysed":19,"failedJobs":2,"flakyCandidates":1,"skipped":1,"healthScore":78,"size":"S","apiCallsMade":7,"latencyMs":6,"thumbnail":""}
+  ]
+}

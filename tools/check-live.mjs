@@ -1,0 +1,16 @@
+// SPDX-License-Identifier: MIT
+import http from 'node:http';
+import {spawn} from 'node:child_process';
+import {mkdtemp,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+const port=Number(process.env.PORT||8080),base=process.env.SWEATER_MODE==='public'?(process.env.SWEATER_PUBLIC_API_BASE||'https://api.github.com'):process.env.GATEWAY_BASE||'http://sprite.internal/v1/gateway',mode=process.env.SWEATER_MODE==='public'?'public':'connector';
+const checks=[];const report=(name,ok,detail='')=>{checks.push(ok);console.log(`${ok?'PASS':'FAIL'} ${name}${detail?`: ${detail}`:''}`)};
+const required=mode==='public'?['SWEATER_REPO']:['GATEWAY_BASE','GITHUB_CONNECTION_ID','SWEATER_REPO'];
+report('Node version',Number(process.versions.node.split('.')[0])>=18,`Node ${process.versions.node}`);
+const present=required.filter(name=>Boolean(process.env[name]));report('env vars present',present.length===required.length,`${present.join(', ')||'none'}${present.length===required.length?'':' (missing required names)'}`);
+let free=true,probe=http.createServer();try{await new Promise((resolve,reject)=>{probe.once('error',reject);probe.listen(port,'127.0.0.1',resolve)});}catch{free=false}finally{if(probe.listening)await new Promise(resolve=>probe.close(resolve))}report('port free',free,`port ${port}`);
+let gateway=false,connector=false,repoReadable=false,firstFetch=false,healthOk=false,child,dir;
+if(free&&present.length===required.length){try{const path=`repos/${process.env.SWEATER_REPO}/actions/runs?per_page=1`;const response=await fetch(mode==='public'?`${base}/${path}`:`${base}/github/${process.env.GITHUB_CONNECTION_ID}/${path}`,{signal:AbortSignal.timeout(2500)});gateway=true;connector=mode==='public'||response.status!==404&&response.status!==403;report('gateway reachable',gateway);report('connector found',connector,mode==='public'?'not required in public mode':connector?'gateway accepted connector request':'check connection id and access');if(response.ok){const data=await response.json();repoReadable=Array.isArray(data.workflow_runs);firstFetch=repoReadable&&data.workflow_runs.length>0}report('repo readable',repoReadable);report('first fetch OK',firstFetch)}catch{report('gateway reachable',false);report('connector found',false,mode==='public'?'not required in public mode':'request failed');report('repo readable',false);report('first fetch OK',false)}}else{for(const name of ['gateway reachable','connector found','repo readable','first fetch OK'])report(name,false,'prerequisite failed')}
+if(free&&present.length===required.length){dir=await mkdtemp(join(tmpdir(),'sweater-live-'));child=spawn(process.execPath,['server.mjs'],{cwd:process.cwd(),env:{...process.env,SWEATER_DATA_DIR:join(dir,'data'),SWEATER_EVERY_MIN:'999'},stdio:'ignore'});for(let i=0;i<35;i++){try{const h=await fetch(`http://127.0.0.1:${port}/api/health`,{signal:AbortSignal.timeout(400)});if(h.ok){const data=await h.json();healthOk=data.ok===true&&data.mode===mode;break}}catch{}await new Promise(resolve=>setTimeout(resolve,100))}}report('/api/health OK',healthOk);
+child?.kill();if(dir)await rm(dir,{recursive:true,force:true});process.exitCode=checks.every(Boolean)?0:1;
